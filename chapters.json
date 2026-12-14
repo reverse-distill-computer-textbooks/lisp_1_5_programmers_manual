@@ -1,0 +1,87 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "I. The LISP language",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "II. The LISP interpreter system",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "III. Extensions to the Lisp language",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "IV. Arithmetic in Lisp",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "V. The program feature",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "VI. Running a LISP 1.5 job",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "VII. How lists inhabit memory",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "VIII. A propositional proof search in LISP",
+    "part": "The 1962 manual"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "Appendix A. A map of the system primitives",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "Appendix B. Walking the actual evaluator",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "Appendix C. LAP and symbolic IBM instructions",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/d.md",
+    "title": "Appendix D. Compiling Lisp in Lisp",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/e.md",
+    "title": "Appendix E. Overlord and the batch image",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/f.md",
+    "title": "Appendix F. Reading, printing, and operating on characters",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/g.md",
+    "title": "Appendix G. Memory regions and collector mechanics",
+    "part": "Appendices A–H"
+  },
+  {
+    "file": "chapters/h.md",
+    "title": "Appendix H. Recursion and the push-down store",
+    "part": "Appendices A–H"
+  }
+]
